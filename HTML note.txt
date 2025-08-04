@@ -1,0 +1,25 @@
+
+br=use for separating the lines
+strong= use to bold 
+
+pre =use for separating the lines
+&nbsp; = if we want space without pre
+<!-- ppp --> use for commenting, use for hide code
+<tr> </tr>=means row
+<td> </td>= use for column tag
+<th> </th>=use for heading bolds in tables
+
+learn
+html tag revision
+webpage 1,2,3 
+www
+http
+https
+tags  
+div
+aside
+section
+footer
+main
+figure
+fig caption
